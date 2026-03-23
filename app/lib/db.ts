@@ -1,5 +1,3 @@
-import { Pool } from 'pg';
+import { sql } from '@vercel/postgres';
 
-export const pool = new Pool({
-  connectionString: process.env.DATABASE_URL,
-});
+export { sql };
